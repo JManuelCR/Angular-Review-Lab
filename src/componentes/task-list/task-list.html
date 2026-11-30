@@ -17,8 +17,8 @@
       <tr 
       app-task-item [item]="task" 
       (complete)="onComplete($event)"
-      (delete)="onDelete($event)"
-      (update)="onUpdate($event)"
+      (remove)="onDelete($event)"
+      (edit)="onUpdate($event)"
       >
       </tr>
     }

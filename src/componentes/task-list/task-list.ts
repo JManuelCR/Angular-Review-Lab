@@ -9,7 +9,7 @@ import { Task } from '../../interfaces/servicesInterfaces';
   styleUrl: './task-list.css',
   templateUrl: './task-list.html',
 })
-export class TaskList implements TaskList {
+export class TaskList  {
   private readonly taskListService = inject(TaskListService);
 
   get tasks() {

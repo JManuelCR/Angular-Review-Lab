@@ -10,7 +10,7 @@
   <td>{{ item.status }}</td>
   <td>
     <button class="complete" (click)="complete.emit(item)">Mark as a complete</button>
-    <button class="delete" (click)="delete.emit(item.id)">Delete Task</button>
-    <button class="update" (click)="update.emit(item)">Update task</button>
+    <button class="delete" (click)="remove.emit(item.id)">Delete Task</button>
+    <button class="update" (click)="edit.emit(item)">Update task</button>
   </td>
 }
