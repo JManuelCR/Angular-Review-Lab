@@ -1,7 +1,6 @@
 export enum TaskStatus {
     cancelled = "Cancelled",
     created = "Created",
-    Done = "Finished",
     pending = "Pending",
     progress = "In progress",
     complete = "Completed"
