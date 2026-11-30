@@ -30,7 +30,7 @@ export class TaskListService {
     },
   ];
   add(task: Task): void {
-    this.tasksList.push(task);
+    this.tasksList = [...this.tasksList, task];
   }
 
   get list(): Task[] {
