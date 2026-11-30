@@ -1,11 +1,8 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { ActivitiesList } from '../templates/activities-list/activities-list';
 
 @Component({
-  imports: [RouterOutlet,
-    ActivitiesList
-  ],
+  imports: [ActivitiesList],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
