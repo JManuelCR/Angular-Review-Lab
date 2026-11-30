@@ -10,7 +10,7 @@ import { Task } from '../../interfaces/servicesInterfaces';
   templateUrl: './task-list.html',
 })
 export class TaskList implements TaskList {
-  public taskListService = inject(TaskListService);
+  private readonly taskListService = inject(TaskListService);
 
   get tasks() {
     return this.taskListService.list;
