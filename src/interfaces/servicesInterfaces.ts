@@ -24,7 +24,7 @@ export interface Task {
 }
 export interface TaskList {
     add(task: Task): void;
-    delete(id: number): void;
+    delete(id: string): void;
     get(): Task[];
     length: number;
     update(task: Task): void;
