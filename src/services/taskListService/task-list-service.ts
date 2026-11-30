@@ -38,7 +38,6 @@ export class TaskListService {
   }
 
   update(task: Task): void {
-    debugger
     this.tasksList = this.tasksList.map(t => 
         t.id === task.id  ? task : t
     )
