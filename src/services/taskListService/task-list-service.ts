@@ -3,9 +3,6 @@ import { Task, TaskListInterface, TaskStatus } from '../../interfaces/servicesIn
 
 @Service()
 export class TaskListService implements TaskListInterface{
-  get(): Task[] {
-      throw new Error('Method not implemented.');
-  }
   protected tasksList: Task[] = [
     {
         description: "first task",
@@ -36,7 +33,7 @@ export class TaskListService implements TaskListInterface{
     this.tasksList = [...this.tasksList, task];
   }
 
-  get list(): Task[] {
+  getTasksList(): Task[] {
     return this.tasksList;
   }
   get length():number {

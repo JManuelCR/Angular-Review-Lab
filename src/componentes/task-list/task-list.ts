@@ -13,7 +13,7 @@ export class TaskList {
   private readonly taskListService = inject(TaskListService);
 
   get tasks() {
-    return this.taskListService.list;
+    return this.taskListService.getTasksList();
   }
 
   onComplete(task: Task) {
