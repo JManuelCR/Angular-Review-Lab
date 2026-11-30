@@ -37,12 +37,12 @@ export class TaskListService {
     return this.tasksList;
   }
 
-  update(task: Task): void {
+  edit(task: Task): void {
     this.tasksList = this.tasksList.map(t => 
         t.id === task.id  ? task : t
     )
   }
-  delete(taskId: string): void {
+  remove(taskId: string): void {
     this.tasksList = this.tasksList.filter(t => t.id !== taskId);
   }
   complete(task: Task): void {

@@ -20,9 +20,9 @@ export class TaskList implements TaskList {
     this.taskListService.complete(task);
   }
   onDelete(id: string) {
-    this.taskListService.delete(id);
+    this.taskListService.remove(id);
   }
   onUpdate(task: Task) {
-    this.taskListService.update(task);
+    this.taskListService.edit(task);
   }
 }
