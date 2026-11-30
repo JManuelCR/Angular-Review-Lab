@@ -19,7 +19,7 @@ export class TaskList {
   onComplete(task: Task) {
     this.taskListService.complete(task);
   }
-  onDelete(id: string) {
+  onRemove(id: string) {
     this.taskListService.remove(id);
   }
   onUpdate(task: Task) {
