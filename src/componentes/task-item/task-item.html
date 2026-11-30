@@ -1,0 +1,16 @@
+@if (item) {
+  <td>{{ item.title }}</td>
+  <td>{{ item.description }}</td>
+  @if (item.assigned) {
+    <td>{{ item.assigned.name }} {{ item.assigned.lastName }}</td>
+  } @else {
+    <td>-----</td>
+  }
+  <td>{{ item.endDate | date     }}</td>
+  <td>{{ item.status }}</td>
+  <td>
+    <button class="complete" (click)="complete.emit(item)">Mark as a complete</button>
+    <button class="delete" (click)="delete.emit(item.id)">Delete Task</button>
+    <button class="update" (click)="update.emit(item)">Update task</button>
+  </td>
+}

@@ -1,0 +1,27 @@
+<table>
+  <caption>
+    List activities table
+  </caption>
+  <title>Activities List</title>
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Assigned to</th>
+      <th>Expected end date</th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (task of tasks; track task.id) {
+      <tr 
+      app-task-item [item]="task" 
+      (complete)="onCompete($event)"
+      (delete)="onDelete($event)"
+      (update)="onUpdate($event)"
+      >
+      </tr>
+    }
+  </tbody>
+</table>

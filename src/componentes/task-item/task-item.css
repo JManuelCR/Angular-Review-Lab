@@ -1,0 +1,24 @@
+td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e5e5;
+  vertical-align: top;
+}
+button {
+  margin-right: 4px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 1px 2px gray;
+  margin-right: 16px;
+}
+button:hover{
+    cursor: pointer;
+}
+.complete{
+    background-color: rgba(19, 155, 19, 0.406);
+}
+.delete{
+    background-color: rgba(255, 0, 0, 0.45);
+}
+.update{
+    background-color: rgba(255, 255, 0, 0.228);
+}

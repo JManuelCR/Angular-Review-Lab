@@ -1,0 +1,28 @@
+import { Component, inject } from '@angular/core';
+import { TaskItem } from '../task-item/task-item';
+import { TaskListService } from '../../services/taskListService/task-list-service';
+import { Task } from '../../interfaces/servicesInterfaces';
+
+@Component({
+  imports: [TaskItem],
+  selector: 'app-task-list',
+  styleUrl: './task-list.css',
+  templateUrl: './task-list.html',
+})
+export class TaskList {
+  public taskListService = inject(TaskListService);
+
+  get tasks() {
+    return this.taskListService.list;
+  }
+
+  onCompete(task: Task) {
+    this.taskListService.complete(task);
+  }
+  onDelete(id: string) {
+    this.taskListService.delete(id);
+  }
+  onUpdate(task: Task) {
+    this.taskListService.update(task);
+  }
+}
