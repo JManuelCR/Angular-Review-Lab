@@ -16,7 +16,7 @@ export class TaskList {
     return this.taskListService.list;
   }
 
-  onCompete(task: Task) {
+  onComplete(task: Task) {
     this.taskListService.complete(task);
   }
   onDelete(id: string) {
