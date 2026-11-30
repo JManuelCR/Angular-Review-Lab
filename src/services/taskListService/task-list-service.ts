@@ -45,7 +45,7 @@ export class TaskListService implements TaskListInterface{
         t.id === task.id  ? task : t
     )
   }
-  delete(taskId: string): void {
+  remove(taskId: string): void {
     this.tasksList = this.tasksList.filter(t => t.id !== taskId);
   }
   complete(task: Task): void {

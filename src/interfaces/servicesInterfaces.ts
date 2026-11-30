@@ -24,7 +24,7 @@ export interface Task {
 }
 export interface TaskListInterface {
     add(task: Task): void;
-    delete(id: string): void;
+    remove(id: string): void;
     length: number;
     edit(task: Task): void;
     getTasksList():Task[];
