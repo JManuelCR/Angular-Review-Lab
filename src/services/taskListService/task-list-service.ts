@@ -1,5 +1,5 @@
 import { Service } from '@angular/core';
-import { Task, TaskList, TaskStatus } from '../../interfaces/servicesInterfaces';
+import { Task, TaskStatus } from '../../interfaces/servicesInterfaces';
 
 @Service()
 export class TaskListService {

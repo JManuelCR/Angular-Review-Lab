@@ -2,12 +2,9 @@ import {
   Component,
   EventEmitter,
   Input,
-  OnChanges,
-  OnInit,
   Output,
-  SimpleChange,
 } from '@angular/core';
-import { Task, TaskStatus } from '../../interfaces/servicesInterfaces';
+import { Task } from '../../interfaces/servicesInterfaces';
 import { DatePipe, NgClass } from '@angular/common';
 
 @Component({
