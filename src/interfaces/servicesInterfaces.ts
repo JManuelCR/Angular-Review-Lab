@@ -22,7 +22,7 @@ export interface Task {
     title: string;
     updateDate?: Date;
 }
-export interface TaskList {
+export interface TaskListInterface {
     add(task: Task): void;
     delete(id: string): void;
     get(): Task[];
