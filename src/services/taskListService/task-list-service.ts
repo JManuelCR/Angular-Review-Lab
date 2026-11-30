@@ -1,8 +1,11 @@
 import { Service } from '@angular/core';
-import { Task, TaskStatus } from '../../interfaces/servicesInterfaces';
+import { Task, TaskListInterface, TaskStatus } from '../../interfaces/servicesInterfaces';
 
 @Service()
-export class TaskListService {
+export class TaskListService implements TaskListInterface{
+  get(): Task[] {
+      throw new Error('Method not implemented.');
+  }
   protected tasksList: Task[] = [
     {
         description: "first task",
@@ -36,13 +39,16 @@ export class TaskListService {
   get list(): Task[] {
     return this.tasksList;
   }
+  get length():number {
+    return this.tasksList.length
+  }
 
   edit(task: Task): void {
     this.tasksList = this.tasksList.map(t => 
         t.id === task.id  ? task : t
     )
   }
-  remove(taskId: string): void {
+  delete(taskId: string): void {
     this.tasksList = this.tasksList.filter(t => t.id !== taskId);
   }
   complete(task: Task): void {

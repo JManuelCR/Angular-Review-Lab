@@ -9,7 +9,7 @@ import { Task } from '../../interfaces/servicesInterfaces';
   styleUrl: './task-list.css',
   templateUrl: './task-list.html',
 })
-export class TaskList  {
+export class TaskList {
   private readonly taskListService = inject(TaskListService);
 
   get tasks() {
@@ -20,7 +20,7 @@ export class TaskList  {
     this.taskListService.complete(task);
   }
   onDelete(id: string) {
-    this.taskListService.remove(id);
+    this.taskListService.delete(id);
   }
   onUpdate(task: Task) {
     this.taskListService.edit(task);
