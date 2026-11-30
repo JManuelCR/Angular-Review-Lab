@@ -2,7 +2,6 @@
   <caption>
     List activities table
   </caption>
-  <title>Activities List</title>
   <thead>
     <tr>
       <th>Title</th>
@@ -17,7 +16,7 @@
     @for (task of tasks; track task.id) {
       <tr 
       app-task-item [item]="task" 
-      (complete)="onCompete($event)"
+      (complete)="onComplete($event)"
       (delete)="onDelete($event)"
       (update)="onUpdate($event)"
       >
