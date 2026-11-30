@@ -28,4 +28,5 @@ export interface TaskListInterface {
     length: number;
     edit(task: Task): void;
     getTasksList():Task[];
+    complete(task:Task): void;
 }
